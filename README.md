@@ -39,6 +39,8 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=111827" alt="Linux" />
   <img src="https://img.shields.io/badge/OpenVINO-0068B5?style=for-the-badge&amp;logo=intel&amp;logoColor=white" alt="OpenVINO" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
 </p>
 
 <div align="center">
