@@ -1,26 +1,15 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Leterhong — 把复杂问题，做成可验证的产品。" />
+  <img src="./assets/hero.svg" width="100%" alt="Leterhong — 全栈开发者 · 学无止境" />
 </div>
 
 ## 你好，我是 Leterhong 👋
 
-**学无止境。** 我喜欢从真实问题出发，把数据、规则、模型和交互组装成**真的能用**的产品。
+全栈开发者，主要使用 TypeScript、Python、Java。学无止境，喜欢做真正有用的产品。
 
-比起「模型能回答什么」，我更在意：**结论有没有证据、自动化有没有边界、交付后能不能经得起真实场景。**
+- 🌐 个人网站：<https://zhz.lethehong.top/projects>
+- 📮 邮箱：<mailto:1977642959@qq.com>
 
-## 我的构建循环
-
-1. **追问问题** — 不为了用 AI 而用 AI，先找到真实场景里最值得解决的那一件事。
-2. **构建证据** — 让结论可追溯、可复算，把「感觉靠谱」变成「可以被检查」。
-3. **交付产品** — 不只停在 Demo，把权限、边界、体验与可维护性一起打磨。
-
-## 我在构建的三条线
-
-- **可验证的 AI** — [FinOS AI](https://github.com/Leterhong/FinOS-AI)、[GEO Radar](https://github.com/Leterhong/GEO-Radar)、[NetOps Agent](https://github.com/Leterhong/NetOps-Agent)：让模型判断回到真实证据、规则与可复查的流程里。
-- **人的工作台** — [MultiChat](https://github.com/Leterhong/MultiChat)、[DocGuard AI](https://github.com/Leterhong/local-docguard-skill)：把模型、工具和上下文组织成顺手、可控的日常工具。
-- **产业现场** — [巡维云 EquipCare](https://github.com/Leterhong/EquipCare)、[电策 ChargeMind](https://github.com/Leterhong/ChargeMind)：用事件驱动、权限、审计与可验证的口径，把业务系统做扎实。
-
-## 工具箱
+## 技术栈
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
@@ -42,7 +31,3 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
 </p>
-
-<div align="center">
-  <sub>保持好奇，认真交付。如果想聊聊 AI Agent、企业软件或开源，欢迎从上面的项目开始逛。</sub>
-</div>
