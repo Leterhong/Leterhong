@@ -7,7 +7,7 @@
 全栈开发者，主要使用 TypeScript、Python、Java。学无止境，喜欢做真正有用的产品。
 
 - 🌐 个人网站：<https://zhz.lethehong.top/projects>
-- 📮 邮箱：<mailto:1977642959@qq.com>
+- 📮 邮箱：[1977642959@qq.com](mailto:1977642959@qq.com)
 
 ## 技术栈
 
